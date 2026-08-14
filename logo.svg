@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="200" viewBox="0 0 640 200">
+  <!-- gitx wordmark: dark panel, branch-graph glyph, light-blue accents -->
+  <rect width="640" height="200" rx="24" fill="#0d1117"/>
+  <rect x="1.5" y="1.5" width="637" height="197" rx="22.5" fill="none" stroke="#30363d" stroke-width="3"/>
+
+  <!-- branch glyph: two commits merging into one -->
+  <g stroke="#7dd3fc" stroke-width="10" fill="none" stroke-linecap="round">
+    <path d="M70 55 v90"/>
+    <path d="M130 55 v30 c0 22 -14 26 -30 32"/>
+  </g>
+  <g fill="#0d1117" stroke="#7dd3fc" stroke-width="10">
+    <circle cx="70" cy="55" r="16"/>
+    <circle cx="130" cy="55" r="16"/>
+    <circle cx="70" cy="145" r="16"/>
+  </g>
+  <circle cx="70" cy="55" r="6" fill="#7dd3fc"/>
+  <circle cx="130" cy="55" r="6" fill="#7dd3fc"/>
+  <circle cx="70" cy="145" r="6" fill="#7dd3fc"/>
+
+  <!-- wordmark -->
+  <text x="185" y="128" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="84" font-weight="700" fill="#e6edf3" letter-spacing="-2">git<tspan fill="#7dd3fc">x</tspan></text>
+
+  <!-- tagline -->
+  <text x="188" y="160" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="20" fill="#8b949e" letter-spacing="4">MACHINE-READABLE GIT CONTEXT</text>
+</svg>
